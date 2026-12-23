@@ -527,3 +527,9 @@ footer h2{font-size:1.3rem}
 .venue-conf b{font:700 2.1rem/1 var(--sans);letter-spacing:-.02em}
 .venue-where{border-left:2px solid var(--rule);padding-left:22px;font:500 1rem/1.45 var(--sans);color:var(--ink-2)}
 @media (max-width:560px){.venue-conf img{height:38px}.venue-conf b{font-size:1.75rem}.venue-where{border-left:0;padding-left:0}}
+
+/* two calls in the top bar */
+.status .wrap{justify-content:space-between;gap:6px 28px}
+.status p{margin:0;max-width:none}
+.status a{white-space:nowrap;margin-left:4px}
+@media (max-width:900px){.status p span{display:none}}
