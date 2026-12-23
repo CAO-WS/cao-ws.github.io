@@ -9,23 +9,31 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=0e1365a8">
+<link rel="stylesheet" href="styles.css?v=5cf839a1">
 </head>
 <body>
+<div class="status" id="reviewers-wanted">
+  <div class="wrap"><span><strong>Reviewers wanted.</strong> Students and practitioners welcome.</span><a href="https://docs.google.com/forms/d/1QcM-HOkQsnDMWWqiw8ZriC0iD08c02BM2C4vC3NkKGY/viewform" target="_blank" rel="noopener">Sign up to review</a></div>
+</div>
 <nav class="top" aria-label="Sections">
   <div class="wrap">
     <a class="brand" href="#top">CAO <span>2027</span></a>
-    <div class="navlinks"><a href="#about">About</a><a href="#cfp">Call for papers</a><a href="#dates">Dates</a><a href="#schedule">Schedule</a><a href="#speakers">Speakers</a><a href="#organizers">Organizers</a><a href="#participate">Participate</a></div>
+    <div class="navlinks"><a href="#about">About</a><a href="#cfp">Call for papers</a><a href="#dates">Dates</a><a href="#schedule">Schedule</a><a href="#speakers">Speakers</a><a href="#organizers">Organizers</a><a href="#sponsors">Sponsors</a><a href="#participate">Participate</a></div>
   </div>
 </nav>
 <header class="hero" id="top">
   <div class="wrap">
     <div class="edition">The 2nd Workshop on</div>
     <h1><span class="w-catch">Catch,</span> <span class="w-adapt">Adapt,</span><br>and <span class="w-operate">Operate</span></h1>
+    <div class="venue">
+      <a class="venue-conf" href="https://iclr.cc/" target="_blank" rel="noopener" aria-label="ICLR 2027"><img src="images/iclr-logo.png" alt="" width="777" height="213"><b>2027</b></a>
+      <span class="venue-where">San Francisco, California<br>April 29 or 30, 2027 (date to be confirmed)</span>
+    </div>
     <p class="sub">Reliability under drift and beyond: closing the loop for reliable AI after deployment.</p>
     <div class="ctas">
       <a class="btn primary" href="#cfp">Read the call for papers</a>
       <a class="btn" href="#dates">See the dates</a>
+      <a class="btn" href="#sponsors">Sponsor CAO 2027</a>
     </div>
 
     <div id="kir" class="hero-game"><div class="game" tabindex="-1">
@@ -189,7 +197,7 @@
       <li><span class="when">February 17, 2027</span><span class="what">Review deadline.</span></li>
       <li><span class="when">February 20, 2027</span><span class="what">Acceptance notification.</span></li>
       <li><span class="when">February 25, 2027</span><span class="what">Camera-ready deadline.</span></li>
-      <li><span class="when">ICLR 2027</span><span class="what">Workshop day.</span></li>
+      <li><span class="when">April 29 or 30, 2027</span><span class="what">Workshop day at ICLR 2027, San Francisco. Date to be confirmed.</span></li>
     </ol>
   </div>
 </section><section id="schedule"><div class="wrap">
@@ -206,19 +214,68 @@
   <h2>Organizers</h2>
   <div class="orgs row" style="--n:8"><article class="person" title="Trustworthy ML, domain adaptation, and post-deployment reliability."><a class="photolink" href="https://sepidsh.github.io/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><div class="photo p-adapt "><span class="ini" aria-hidden="true">SH</span><img src="images/people/sepid-hosseini.jpg" alt="Photo of Sepid Hosseini" onerror="this.remove()"></div></a><div class="body"><h4><a href="https://sepidsh.github.io/" target="_blank" rel="noopener" title="Open Sepid Hosseini’s website">Sepid Hosseini</a></h4><div class="role" style="font-size:.8rem;font-weight:600;color:#1C7684;margin:2px 0 4px;line-height:1.3">Lead Organizer &amp; General Chair</div><div class="aff">RBC Borealis</div><p>Trustworthy ML, domain adaptation, and post-deployment reliability.</p></div></article><article class="person" title="AI safety, alignment, and interpretability."><a class="photolink" href="https://sites.google.com/view/ariankhorasani/home" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><div class="photo p-operate "><span class="ini" aria-hidden="true">AK</span><img src="images/people/arian-khorasani.jpg" alt="Photo of Arian Khorasani" onerror="this.remove()"></div></a><div class="body"><h4><a href="https://sites.google.com/view/ariankhorasani/home" target="_blank" rel="noopener" title="Open Arian Khorasani’s website">Arian Khorasani</a></h4><div class="role" style="font-size:.8rem;font-weight:600;color:#1C7684;margin:2px 0 4px;line-height:1.3">Program Chair</div><div class="aff">University of Toronto &amp; Vector Institute</div><p>AI safety, alignment, and interpretability.</p></div></article><article class="person" title="Closed-loop and test-time adaptation, and self-improving models."><a class="photolink" href="https://aserety.github.io/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><div class="photo p-adapt "><span class="ini" aria-hidden="true">TY</span><img src="images/people/teresa-yeo.jpg" alt="Photo of Teresa Yeo" onerror="this.remove()"></div></a><div class="body"><h4><a href="https://aserety.github.io/" target="_blank" rel="noopener" title="Open Teresa Yeo’s website">Teresa Yeo</a></h4><div class="role" style="font-size:.8rem;font-weight:600;color:#1C7684;margin:2px 0 4px;line-height:1.3">On-Site Program Co-Chair</div><div class="aff">Google DeepMind</div><p>Closed-loop and test-time adaptation, and self-improving models.</p></div></article><article class="person" title="Robust vision, test-time adaptation, and adaptive computation."><a class="photolink" href="https://imaginarynumber.net/research/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><div class="photo p-catch "><span class="ini" aria-hidden="true">ES</span><img src="images/people/evan-shelhamer.jpg" alt="Photo of Evan Shelhamer" onerror="this.remove()"></div></a><div class="body"><h4><a href="https://imaginarynumber.net/research/" target="_blank" rel="noopener" title="Open Evan Shelhamer’s website">Evan Shelhamer</a></h4><div class="role" style="font-size:.8rem;font-weight:600;color:#1C7684;margin:2px 0 4px;line-height:1.3">On-Site Program Co-Chair</div><div class="aff">UBC &amp; Vector Institute</div><p>Robust vision, test-time adaptation, and adaptive computation.</p></div></article><article class="person" title="Adversarial robustness, AI safety, and multimodal models."><a class="photolink" href="https://fra31.github.io/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><div class="photo p-catch "><span class="ini" aria-hidden="true">FC</span><img src="images/people/francesco-croce.jpg" alt="Photo of Francesco Croce" onerror="this.remove()"></div></a><div class="body"><h4><a href="https://fra31.github.io/" target="_blank" rel="noopener" title="Open Francesco Croce’s website">Francesco Croce</a></h4><div class="role" style="font-size:.8rem;font-weight:600;color:#1C7684;margin:2px 0 4px;line-height:1.3">On-Site Program Co-Chair</div><div class="aff">Aalto University &amp; ELLIS Institute Finland</div><p>Adversarial robustness, AI safety, and multimodal models.</p></div></article><article class="person" title="Foundation models for embodied intelligence and continual learning."><a class="photolink" href="https://sites.google.com/view/elahe-arani/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><div class="photo p-operate "><span class="ini" aria-hidden="true">EA</span><img src="images/people/elahe-arani.jpg" alt="Photo of Elahe Arani" onerror="this.remove()"></div></a><div class="body"><h4><a href="https://sites.google.com/view/elahe-arani/" target="_blank" rel="noopener" title="Open Elahe Arani’s website">Elahe Arani</a></h4><div class="role" style="font-size:.8rem;font-weight:600;color:#1C7684;margin:2px 0 4px;line-height:1.3">Co-Organizer</div><div class="aff">Wayve</div><p>Foundation models for embodied intelligence and continual learning.</p></div></article><article class="person" title="Continual learning, vision–language models, and embodied AI."><a class="photolink" href="https://ppolon.github.io/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><div class="photo p-ink "><span class="ini" aria-hidden="true">JC</span><img src="images/people/jonghyun-choi.jpg" alt="Photo of Jonghyun Choi" onerror="this.remove()"></div></a><div class="body"><h4><a href="https://ppolon.github.io/" target="_blank" rel="noopener" title="Open Jonghyun Choi’s website">Jonghyun Choi</a></h4><div class="role" style="font-size:.8rem;font-weight:600;color:#1C7684;margin:2px 0 4px;line-height:1.3">Co-Organizer</div><div class="aff">Seoul National University</div><p>Continual learning, vision–language models, and embodied AI.</p></div></article><article class="person" title="Distribution shift, adaptation, and failure modes of foundation models."><a class="photolink" href="https://evgeniarusak.github.io/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><div class="photo p-ink "><span class="ini" aria-hidden="true">ER</span><img src="images/people/evgenia-rusak.jpg" alt="Photo of Evgenia Rusak" onerror="this.remove()"></div></a><div class="body"><h4><a href="https://evgeniarusak.github.io/" target="_blank" rel="noopener" title="Open Evgenia Rusak’s website">Evgenia Rusak</a></h4><div class="role" style="font-size:.8rem;font-weight:600;color:#1C7684;margin:2px 0 4px;line-height:1.3">Co-Organizer</div><div class="aff">Cohere</div><p>Distribution shift, adaptation, and failure modes of foundation models.</p></div></article></div>
 </div></section>
+<section id="sponsors"><div class="wrap">
+  <h2>Sponsor CAO 2027</h2>
+  <p class="intro">Help students get here, reward strong work, and keep the conversation going over lunch and coffee. We expect 300 to 350 participants, subject to venue capacity.</p>
+  <h3 class="sub">What could your support do?</h3>
+  <div class="tiers" id="tiers">
+    <div class="tierbtns" role="group" aria-label="Sponsorship level"><button type="button" class="tier" data-tier="community" aria-controls="tier-community" aria-pressed="false"><b>$500</b><span>Community</span></button><button type="button" class="tier" data-tier="silver" aria-controls="tier-silver" aria-pressed="false"><b>$1,000</b><span>Silver</span></button><button type="button" class="tier" data-tier="gold" aria-controls="tier-gold" aria-pressed="true"><b>$3,000</b><span>Gold</span></button><button type="button" class="tier" data-tier="platinum" aria-controls="tier-platinum" aria-pressed="false"><b>$5,000</b><span>Platinum</span></button><button type="button" class="tier" data-tier="lead" aria-controls="tier-lead" aria-pressed="false"><b>$10,000+</b><span>Lead Sponsor</span></button></div>
+    <div class="tierpanels" aria-live="polite">
+      <div class="tierpanel" id="tier-community">
+        <h4>Community <span>$500</span></h4>
+        <div class="cols">
+          <div><h5>What it could fund, for example</h5><ul class="ticks"><li>One Best Poster award</li><li>Or support toward one student’s attendance</li></ul></div>
+          <div><h5>How we recognize you</h5><ul class="ticks"><li>Logo on the workshop website and acknowledgment slides</li><li>Collective social media thank-you</li></ul></div>
+        </div>
+        <a class="mailbtn" href="mailto:caoiclr@gmail.com?subject=CAO%202027%20sponsorship%3A%20Community"><svg class="env" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Email us about Community sponsorship</span></a>
+      </div>
+      <div class="tierpanel" id="tier-silver">
+        <h4>Silver <span>$1,000</span></h4>
+        <div class="cols">
+          <div><h5>What it could fund, for example</h5><ul class="ticks"><li>The Best Paper award</li><li>Or support for one or two students</li></ul></div>
+          <div><h5>How we recognize you</h5><ul class="ticks"><li>Everything in Community</li><li>Acknowledgment in the opening and closing remarks</li></ul></div>
+        </div>
+        <a class="mailbtn" href="mailto:caoiclr@gmail.com?subject=CAO%202027%20sponsorship%3A%20Silver"><svg class="env" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Email us about Silver sponsorship</span></a>
+      </div>
+      <div class="tierpanel" id="tier-gold">
+        <h4>Gold <span>$3,000</span></h4>
+        <div class="cols">
+          <div><h5>What it could fund, for example</h5><ul class="ticks"><li>The full awards package: one Best Paper and three Best Posters</li><li>Or support for three to six students</li></ul></div>
+          <div><h5>How we recognize you</h5><ul class="ticks"><li>Everything in Silver</li><li>Dedicated social media thank-you</li><li>Approved materials or giveaways</li></ul></div>
+        </div>
+        <a class="mailbtn" href="mailto:caoiclr@gmail.com?subject=CAO%202027%20sponsorship%3A%20Gold"><svg class="env" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Email us about Gold sponsorship</span></a>
+      </div>
+      <div class="tierpanel" id="tier-platinum">
+        <h4>Platinum <span>$5,000</span></h4>
+        <div class="cols">
+          <div><h5>What it could fund, for example</h5><ul class="ticks"><li>Support for five to ten students</li><li>Or the full awards package plus two to five students</li></ul></div>
+          <div><h5>How we recognize you</h5><ul class="ticks"><li>Everything in Gold</li><li>Prominent logo placement</li><li>Sponsor table, subject to venue availability</li></ul></div>
+        </div>
+        <a class="mailbtn" href="mailto:caoiclr@gmail.com?subject=CAO%202027%20sponsorship%3A%20Platinum"><svg class="env" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Email us about Platinum sponsorship</span></a>
+      </div>
+      <div class="tierpanel" id="tier-lead">
+        <h4>Lead Sponsor <span>$10,000+</span></h4>
+        <div class="cols">
+          <div><h5>What it could fund, for example</h5><ul class="ticks"><li>Support for ten or more students: our whole goal for 2027</li></ul></div>
+          <div><h5>How we recognize you</h5><ul class="ticks"><li>Everything in Platinum</li><li>Lead logo placement</li><li>Dedicated acknowledgment of your contribution</li></ul></div>
+        </div>
+        <a class="mailbtn" href="mailto:caoiclr@gmail.com?subject=CAO%202027%20sponsorship%3A%20Lead%20Sponsor"><svg class="env" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Email us about lead sponsorship</span></a>
+      </div>
+    </div>
+  </div>
+  <h3>Or fund one activity</h3>
+  <p>Choose student support, research awards, lunch, coffee and snacks, or souvenirs. We will thank you during that activity. Co-sponsorship is welcome.</p>
+  <p><a class="mailbtn ghost" href="cao2027-sponsors.pdf" target="_blank" rel="noopener"><svg class="env" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Read the prospectus (PDF, 2 pages)</span></a></p>
+  <p class="muted sponsornote">Contributions and recognition are subject to ICLR and venue policies. Sponsorship does not influence paper acceptance, award selection, or the scientific program.</p>
+</div></section>
 <section id="participate"><div class="wrap">
   <h2>Taking part</h2>
-  <div class="calls">
-    <div class="callcard" id="become-reviewer">
+  <div class="callout" id="become-reviewer">
+    <div>
       <h3>Call for reviewers</h3>
-      <p>Students and practitioners welcome.</p>
-      <a class="mailbtn" href="https://docs.google.com/forms/d/1QcM-HOkQsnDMWWqiw8ZriC0iD08c02BM2C4vC3NkKGY/viewform" target="_blank" rel="noopener"><svg class="env" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Fill in the reviewer form</span></a>
+      <p>Students and practitioners welcome. When we proposed the workshop, 104 reviewers from 70+ institutions had already committed. Reviews are due February 17, 2027.</p>
     </div>
-    <div class="callcard" id="sponsors">
-      <h3>Call for sponsors</h3>
-      <p>Support travel awards and prizes.</p>
-      <a class="mailbtn" href="mailto:caoiclr@gmail.com?subject=CAO%202027%20sponsorship"><svg class="env" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Email us about sponsoring</span></a>
-    </div>
+    <a class="mailbtn" href="https://docs.google.com/forms/d/1QcM-HOkQsnDMWWqiw8ZriC0iD08c02BM2C4vC3NkKGY/viewform" target="_blank" rel="noopener"><svg class="env" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Fill in the reviewer form</span></a>
   </div>
   <div class="shortcards">
     <div><h3>In person</h3><p>Can’t make it in person? Email us.</p></div>
@@ -269,6 +326,23 @@
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
   window.addEventListener('resize', update);
   update();
+})();
+</script>
+<script>
+(function () {
+  var box = document.getElementById('tiers');
+  if (!box) return;
+  var btns = Array.prototype.slice.call(box.querySelectorAll('.tier'));
+  function pick(id) {
+    btns.forEach(function (b) {
+      var on = b.getAttribute('data-tier') === id;
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      document.getElementById('tier-' + b.getAttribute('data-tier')).hidden = !on;
+    });
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { pick(b.getAttribute('data-tier')); }); });
+  box.classList.add('live');
+  pick('gold');
 })();
 </script>
 </body>
